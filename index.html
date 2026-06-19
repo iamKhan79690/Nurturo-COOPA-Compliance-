@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nurturo — Children's Privacy Policy</title>
+<meta name="description" content="Nurturo Children's Privacy Policy and COPPA compliance — how we collect, use, and protect your child's data." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #FDFBF7;
+    --teal: #4EC3C3;
+    --teal-light: #81D4C6;
+    --mint: #A0DFD4;
+    --mint-soft: #E0F7F7;
+    --pink: #FFB7B2;
+    --peach: #FFE4B5;
+    --egg: #FFF8EE;
+    --heading: #1E293B;
+    --body: #475569;
+    --muted: #64748B;
+    --white: #FFFFFF;
+    --border: #E2E8F0;
+    --shadow: 0 10px 30px rgba(78, 195, 195, 0.10);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Quicksand', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--body);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(160, 223, 212, 0.18), transparent 35%),
+      radial-gradient(circle at 88% 4%, rgba(255, 183, 178, 0.14), transparent 30%);
+    background-attachment: fixed;
+  }
+
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px 80px; }
+
+  /* Header */
+  header {
+    text-align: center;
+    padding: 56px 0 36px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--mint);
+    color: #0F0F0F;
+    border: 1px solid #CCFCE7;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-size: clamp(28px, 6vw, 40px);
+    font-weight: 700;
+    color: var(--heading);
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+  }
+  .subtitle { font-size: 16px; color: var(--muted); font-weight: 500; }
+  .updated {
+    margin-top: 16px;
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  /* Safety banner */
+  .banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--mint);
+    border: 1px solid #CCFCE7;
+    border-radius: 18px;
+    padding: 20px 22px;
+    margin-bottom: 28px;
+  }
+  .banner .icon { font-size: 30px; line-height: 1; }
+  .banner h3 { color: #0F0F0F; font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+  .banner p { color: #0F0F0F; font-size: 14px; }
+
+  /* TOC */
+  .toc {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px 24px;
+    margin-bottom: 28px;
+    box-shadow: var(--shadow);
+  }
+  .toc h4 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted);
+    margin-bottom: 14px;
+    font-weight: 700;
+  }
+  .toc ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; }
+  .toc a {
+    color: var(--heading);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+    transition: color 0.15s;
+  }
+  .toc a:hover { color: var(--teal); }
+  .toc a .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--teal); flex-shrink: 0;
+  }
+
+  /* Sections */
+  section.card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px 30px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow);
+    scroll-margin-top: 24px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .card-head .pill {
+    width: 44px; height: 44px;
+    border-radius: 14px;
+    background: var(--mint-soft);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+  .card-head h2 {
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--heading);
+    letter-spacing: -0.4px;
+  }
+  .card p { margin-bottom: 12px; font-size: 15.5px; font-weight: 500; }
+  .card p:last-child { margin-bottom: 0; }
+  .sub {
+    font-weight: 700 !important;
+    color: var(--heading) !important;
+    margin-top: 18px;
+    margin-bottom: 8px !important;
+    font-size: 15.5px;
+  }
+  .card ul.bullets {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+  }
+  .card ul.bullets li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 7px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--body);
+  }
+  .card ul.bullets li::before {
+    content: '';
+    position: absolute;
+    left: 4px; top: 9px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--teal-light);
+  }
+  .card ul.bullets.no li::before { background: var(--pink); }
+  .card a { color: var(--teal); font-weight: 600; word-break: break-word; }
+
+  .contact-box {
+    background: var(--egg);
+    border: 1px solid var(--peach);
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin: 14px 0;
+  }
+  .contact-box p { margin-bottom: 4px; }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    margin-top: 44px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13.5px;
+    font-weight: 500;
+  }
+  footer strong { color: var(--heading); }
+  footer a { color: var(--teal); text-decoration: none; font-weight: 600; }
+
+  @media (max-width: 560px) {
+    .toc ul { grid-template-columns: 1fr; }
+    section.card { padding: 22px 20px; }
+    header { padding: 40px 0 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="badge">🛡️ COPPA Compliant</span>
+    <h1>Children's Privacy Policy</h1>
+    <p class="subtitle">Nurturo — a habit-tracking app with a virtual pet, made for kids</p>
+    <p class="updated">Last updated: June 19, 2026</p>
+  </header>
+
+  <div class="banner">
+    <span class="icon">🛡️</span>
+    <div>
+      <h3>Safety First</h3>
+      <p>We keep your child's data private and safe. Everything is stored securely, and we never use it for advertising.</p>
+    </div>
+  </div>
+
+  <p style="margin-bottom:28px; font-size:16px; font-weight:500;">
+    This policy explains what information Nurturo collects from and about children, how we
+    use it, and the rights you have as a parent or guardian. Nurturo is operated by
+    <strong>O2&nbsp;LABS&nbsp;LLC</strong>. We collect only the minimum data necessary to provide
+    the app, and a parent or guardian must provide verifiable consent before any child data is
+    collected.
+  </p>
+
+  <nav class="toc">
+    <h4>Contents</h4>
+    <ul>
+      <li><a href="#collect"><span class="dot"></span>Information We Collect</a></li>
+      <li><a href="#use"><span class="dot"></span>How We Use Your Data</a></li>
+      <li><a href="#third-party"><span class="dot"></span>Third-Party Services</a></li>
+      <li><a href="#rights"><span class="dot"></span>Your Rights as a Parent</a></li>
+      <li><a href="#retention"><span class="dot"></span>Data Retention &amp; Deletion</a></li>
+      <li><a href="#contact"><span class="dot"></span>Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <section class="card" id="collect">
+    <div class="card-head"><span class="pill">📋</span><h2>Information We Collect</h2></div>
+    <p>We collect only the minimum data necessary to provide the Nurturo experience. A parent or guardian must provide verifiable consent before any child data is collected.</p>
+
+    <p class="sub">Child data stored in our database:</p>
+    <ul class="bullets">
+      <li>Child's first name (for in-app personalization only)</li>
+      <li>Pet name and character selection (Leo, Luna, Pao, or Foxy)</li>
+      <li>Daily habits selected by the child (up to 5 habits)</li>
+      <li>Habit completion logs (which habits were completed and on what date)</li>
+      <li>Streak counts (current streak and best streak)</li>
+      <li>Trait progress scores (discipline, kindness, curiosity)</li>
+      <li>Diamond balance (in-app reward currency earned through habit completion)</li>
+      <li>Pet care stats (energy, happiness, cleanliness levels)</li>
+    </ul>
+
+    <p class="sub">Parent data:</p>
+    <ul class="bullets">
+      <li>Parent email address (for account creation and communication)</li>
+      <li>Password (securely hashed and stored by Clerk, our auth provider)</li>
+      <li>Subscription status (premium plan type and expiration, if applicable)</li>
+    </ul>
+
+    <p class="sub">Data stored locally on device only (never sent to our servers):</p>
+    <ul class="bullets">
+      <li>Parent access PIN (4-digit code for parent-only features)</li>
+      <li>Notification preferences</li>
+      <li>Parental control settings (usage limits, quiet hours, bedtime mode)</li>
+      <li>Pet Mart purchase history (virtual items and accessories)</li>
+    </ul>
+
+    <p class="sub">Data we do NOT collect:</p>
+    <ul class="bullets no">
+      <li>Photos, videos, or audio recordings</li>
+      <li>Location or GPS data</li>
+      <li>Contacts or address book</li>
+      <li>Device identifiers (UDID, advertising ID, IMEI)</li>
+      <li>Browsing history or social media accounts</li>
+    </ul>
+  </section>
+
+  <section class="card" id="use">
+    <div class="card-head"><span class="pill">💡</span><h2>How We Use Your Data</h2></div>
+    <p>All child data is used exclusively to provide app functionality. We never use child data for advertising, profiling, or marketing purposes.</p>
+
+    <p class="sub">We use child data to:</p>
+    <ul class="bullets">
+      <li>Display the child's name and personalize the in-app experience</li>
+      <li>Track daily habit completions and calculate streaks</li>
+      <li>Manage the virtual pet's mood, energy, and growth</li>
+      <li>Award diamonds and track reward progress</li>
+      <li>Schedule local device notifications (reminders and pet alerts)</li>
+      <li>Allow parents to view their child's progress</li>
+    </ul>
+
+    <p class="sub">We DO NOT:</p>
+    <ul class="bullets no">
+      <li>Sell, rent, or trade any personal information to third parties</li>
+      <li>Use child data for targeted or behavioral advertising</li>
+      <li>Create advertising profiles based on child activity</li>
+      <li>Share child data with ad networks or data brokers</li>
+    </ul>
+  </section>
+
+  <section class="card" id="third-party">
+    <div class="card-head"><span class="pill">🔄</span><h2>Third-Party Services</h2></div>
+    <p>We use a limited number of third-party services to operate Nurturo. Each service receives only the minimum data required.</p>
+
+    <p class="sub">Clerk (Authentication)</p>
+    <p>Handles parent account creation, login, and email verification. Only parent data — no child data is shared with Clerk.</p>
+
+    <p class="sub">Supabase (Database)</p>
+    <p>Secure storage of all app data. Encrypted in transit (TLS/SSL) and at rest with enterprise-grade security.</p>
+
+    <p class="sub">RevenueCat (Subscriptions)</p>
+    <p>Processes Nurturo Pro premium subscriptions. Only parent user ID and purchase data — no child data is shared.</p>
+
+    <p class="sub">Expo Push Notifications</p>
+    <p>All notifications are scheduled and triggered locally on the device. No data is sent to external notification servers.</p>
+
+    <p style="margin-top:16px;"><strong>We DO NOT use analytics, tracking services, advertising networks, or social media SDKs.</strong></p>
+  </section>
+
+  <section class="card" id="rights">
+    <div class="card-head"><span class="pill">💛</span><h2>Your Rights as a Parent</h2></div>
+    <p>Under COPPA, parents and legal guardians have the following rights:</p>
+
+    <p class="sub">Right to Review</p>
+    <p>You may review all personal information collected from your child at any time via the parent dashboard (Settings &gt; Parents).</p>
+
+    <p class="sub">Right to Delete</p>
+    <p>You may request deletion of your child's data at any time. Options include deleting child data only or the entire family account. Access via Settings &gt; Parents &gt; Data &amp; Privacy.</p>
+
+    <p class="sub">Right to Withdraw Consent</p>
+    <p>When consent is withdrawn, all child data is permanently deleted from our servers and the child will no longer be able to use the app.</p>
+
+    <p class="sub">Right to Refuse Further Collection</p>
+    <p>You may refuse further collection of your child's information, which will result in deletion of existing data.</p>
+
+    <p class="sub">Data Portability</p>
+    <p>You may request a copy of all data associated with your child's account by contacting us at <a href="mailto:hello@o2l.tech">hello@o2l.tech</a>.</p>
+
+    <p style="margin-top:16px;"><strong>We respond to all requests within 3 days.</strong></p>
+  </section>
+
+  <section class="card" id="retention">
+    <div class="card-head"><span class="pill">⏱️</span><h2>Data Retention &amp; Deletion</h2></div>
+
+    <p class="sub">Data Retention</p>
+    <ul class="bullets">
+      <li>Child data is retained for as long as the family account is active</li>
+      <li>We do not retain child data longer than necessary to provide the service</li>
+      <li>Locally stored data remains on device until the app is uninstalled or the user signs out</li>
+    </ul>
+
+    <p class="sub">Data Deletion</p>
+    <p>When a parent requests data deletion or deletes the account:</p>
+    <ul class="bullets">
+      <li>All child records are permanently removed from our database (profile, pet, habits, logs, streaks, trait progress, diamonds)</li>
+      <li>The parent account is removed from our database and from Clerk</li>
+      <li>Local device storage is cleared</li>
+      <li>Deletion is permanent and cannot be reversed</li>
+    </ul>
+
+    <p class="sub">Inactive Accounts</p>
+    <ul class="bullets">
+      <li>We may delete accounts inactive for 24 months</li>
+      <li>Parents will be notified via email before any inactive account deletion</li>
+    </ul>
+  </section>
+
+  <section class="card" id="contact">
+    <div class="card-head"><span class="pill">✉️</span><h2>Contact Us</h2></div>
+    <p>If you have questions about this Children's Privacy Policy, our data practices, or wish to exercise your parental rights, please contact us:</p>
+
+    <div class="contact-box">
+      <p><strong>Email:</strong> <a href="mailto:hello@o2l.tech">hello@o2l.tech</a></p>
+      <p><strong>App Name:</strong> Nurturo</p>
+      <p><strong>Developer:</strong> O2 LABS LLC</p>
+    </div>
+
+    <p>For COPPA-related inquiries, we respond within 3 days.</p>
+    <p style="margin-top:12px;">You may also contact the Federal Trade Commission (FTC) for information about COPPA compliance:<br />
+      <a href="https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule" target="_blank" rel="noopener">ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 <strong>O2 LABS LLC</strong> — All rights reserved.</p>
+    <p style="margin-top:6px;">Nurturo · Questions? <a href="mailto:hello@o2l.tech">hello@o2l.tech</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
